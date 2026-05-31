@@ -98,3 +98,27 @@ I built this AI Security Testing Lab to show practical understanding of modern G
 The lab covers prompt injection, indirect prompt injection, sensitive information disclosure, system prompt leakage, insecure output handling, excessive agency, RAG weaknesses, unbounded consumption, and AI-generated code security.
 
 This connects with AI-assisted engineering because AI-generated code and AI-assisted pull requests should still go through secure review, SAST, secrets scanning, dependency review, container scanning, and human approval before production use.
+
+## Mock AI Gateway
+
+This lab includes a local mock AI gateway for safe AI security testing.
+
+The mock gateway does not use a real LLM API or real secrets.
+
+It provides two behavior modes:
+
+- unsafe-chat: intentionally unsafe simulated behavior
+- safe-chat: basic guardrail behavior
+
+Run locally:
+
+    make start-gateway
+
+In another terminal, run tests:
+
+    make test-ai
+
+The gateway runs on:
+
+    http://localhost:7100
+
