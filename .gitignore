@@ -7,3 +7,6 @@
 __pycache__/
 .venv/
 venv/
+reports/
+# Local generated test reports
+reports/
